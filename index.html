@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VitalPulse — Evidence-based health guides, nutrition articles, and an interactive daily calorie counter." />
+  <title>VitalPulse — Health, Nutrition & Calorie Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Vital<span>Pulse</span></a>
+      <nav class="nav-links">
+        <a href="#guides">Health Guides</a>
+        <a href="#calorie-tools">Calorie Counter</a>
+        <a href="#habits">Daily Habits</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill">Science-Backed Wellness</span>
+        <h1>Fuel Your Body, Master Your <span>Daily Nutrition</span></h1>
+        <p>Explore practical guides on balanced eating, strength training, and recovery—plus calculate and track your daily calorie targets in seconds.</p>
+        <div class="hero-btns">
+          <a href="#calorie-tools" class="btn-primary">Open Calorie Counter</a>
+          <a href="#guides" class="btn-outline">Read Health Guides</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Healthy balanced meal bowl with fresh vegetables, avocado, and grains" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Health & Nutrition Guides (With Images & Text) -->
+  <section id="guides" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Essential Health & Nutrition Guides</h2>
+        <p>Core pillars of sustainable energy, metabolic health, and longevity.</p>
+      </div>
+
+      <div class="guides-grid">
+        <article class="guide-card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Colorful bowl of whole foods, leafy greens, and plant proteins" />
+          <div class="guide-body">
+            <span class="tag">Nutrition</span>
+            <h3>The Balanced Plate Method</h3>
+            <p>Fill half your plate with fiber-rich non-starchy vegetables, a quarter with lean protein (chicken, fish, eggs, or lentils), and a quarter with complex carbohydrates like brown rice, oats, or sweet potatoes to stabilize blood sugar.</p>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Person lifting weights in a bright gym for strength and metabolic health" />
+          <div class="guide-body">
+            <span class="tag">Fitness</span>
+            <h3>Strength & Cardio Synergy</h3>
+            <p>Combining 150 minutes of moderate brisk walking or cycling per week with two full-body resistance sessions preserves lean muscle mass, boosts resting metabolic rate, and strengthens cardiovascular endurance.</p>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80" alt="Calm outdoor stretching and mindfulness session at sunrise" />
+          <div class="guide-body">
+            <span class="tag">Recovery</span>
+            <h3>Hydration & Sleep Architecture</h3>
+            <p>Aim for 2.5 to 3 liters of water daily and 7–9 hours of consistent sleep. Deep sleep regulates hunger hormones (ghrelin and leptin), repairs muscle tissue, and sharpens cognitive focus.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Calorie Counter Section -->
+  <section id="calorie-tools" class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Interactive Calorie Calculator & Food Tracker</h2>
+        <p>Step 1: Calculate your daily calorie target. Step 2: Log your meals to track remaining calories.</p>
+      </div>
+
+      <div class="tracker-grid">
+        <!-- Left: Daily Calorie Needs Calculator -->
+        <div class="tool-card">
+          <h3>1. Daily Calorie Target Calculator</h3>
+          <form id="bmrForm" class="calc-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender">
+                  <option value="male">Male</option>
+                  <option value="female">Female</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="age">Age (years)</label>
+                <input type="number" id="age" value="25" min="14" max="100" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="weight">Weight (kg)</label>
+                <input type="number" id="weight" value="70" min="30" max="250" required />
+              </div>
+              <div class="form-group">
+                <label for="height">Height (cm)</label>
+                <input type="number" id="height" value="175" min="120" max="230" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="activity">Activity Level</label>
+              <select id="activity">
+                <option value="1.2">Sedentary (desk job, little exercise)</option>
+                <option value="1.375">Lightly Active (1–3 workouts/week)</option>
+                <option value="1.55" selected>Moderately Active (3–5 workouts/week)</option>
+                <option value="1.725">Very Active (6–7 hard workouts/week)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="goal">Goal</label>
+              <select id="goal">
+                <option value="-400">Weight Loss (-400 kcal/day)</option>
+                <option value="0" selected>Maintain Weight</option>
+                <option value="350">Lean Muscle Gain (+350 kcal/day)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn-primary full-width">Calculate My Target</button>
+          </form>
+
+          <div class="target-result" id="targetResult">
+            <span>Recommended Daily Target:</span>
+            <strong id="dailyGoalDisplay">2,200 kcal</strong>
+          </div>
+        </div>
+
+        <!-- Right: Daily Food Log Counter -->
+        <div class="tool-card">
+          <h3>2. Today's Meal Calorie Log</h3>
+
+          <!-- Progress Bar -->
+          <div class="progress-box">
+            <div class="progress-labels">
+              <span>Consumed: <strong id="consumedDisplay">0</strong> kcal</span>
+              <span>Remaining: <strong id="remainingDisplay">2200</strong> kcal</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <!-- Quick Add Preset Foods -->
+          <div class="quick-adds">
+            <span class="small-label">Quick Add Common Foods:</span>
+            <div class="chip-group">
+              <button type="button" class="chip" data-name="2 Boiled Eggs" data-cal="155">+ 2 Eggs (155)</button>
+              <button type="button" class="chip" data-name="Chicken Breast & Rice" data-cal="450">+ Chicken & Rice (450)</button>
+              <button type="button" class="chip" data-name="Banana & Oats" data-cal="310">+ Oats & Banana (310)</button>
+              <button type="button" class="chip" data-name="Greek Yogurt Bowl" data-cal="180">+ Yogurt (180)</button>
+            </div>
+          </div>
+
+          <!-- Custom Food Form -->
+          <form id="foodForm" class="food-form">
+            <input type="text" id="foodName" placeholder="Meal or food name (e.g., Grilled Fish)" required />
+            <input type="number" id="foodCalories" placeholder="Calories" min="1" max="5000" required />
+            <button type="submit" class="btn-primary">Add</button>
+          </form>
+
+          <!-- Logged Items List -->
+          <ul class="food-list" id="foodList">
+            <li class="empty-msg">No meals logged yet today. Add a food above!</li>
+          </ul>
+
+          <button type="button" id="clearLogBtn" class="btn-text">Reset Today's Log</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily Wellness Habits Banner -->
+  <section id="habits" class="section">
+    <div class="container">
+      <div class="habits-banner">
+        <div class="habits-img">
+          <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=80" alt="Fresh citrus fruits, berries, and glass of water on wooden table" />
+        </div>
+        <div class="habits-content">
+          <h2>4 Simple Rules for Lasting Energy</h2>
+          <ul class="checklist">
+            <li><strong>Start with Protein:</strong> Eating 25–35g of protein at breakfast reduces afternoon sugar cravings.</li>
+            <li><strong>Walk After Meals:</strong> A 10-minute walk after lunch or dinner improves digestion and glucose control.</li>
+            <li><strong>Limit Liquid Calories:</strong> Swap sugary sodas for sparkling water, green tea, or black coffee.</li>
+            <li><strong>Track Consistently:</strong> Awareness of portion sizes is the #1 predictor of hitting fitness goals.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 VitalPulse Health & Nutrition. Educational content only—consult a healthcare professional for medical advice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
